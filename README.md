@@ -1,2 +1,2 @@
-# Secret Encoder Project
+# Secret Encoder 
 This is a Python program to encode and decode messages.
